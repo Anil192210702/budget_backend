@@ -173,6 +173,12 @@ CORS_ALLOWED_ORIGINS = config(
     cast=Csv(),
 )
 
+CORS_ALLOWED_ORIGIN_REGEXES = [
+    r'^https://.*\.onrender\.com$',
+    r'^https://.*\.vercel\.app$',
+    r'^https://.*\.netlify\.app$',
+]
+
 CORS_ALLOW_ALL_ORIGINS = config('CORS_ALLOW_ALL_ORIGINS', default=False, cast=bool)
 CORS_ALLOW_CREDENTIALS = True
 
